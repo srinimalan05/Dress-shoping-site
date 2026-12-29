@@ -1,0 +1,156 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+   
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+.navbarlists{
+    display: flex;
+    column-gap: 10px;
+}
+.navbarlists a{
+    text-decoration: none;
+    color: black;
+}
+.navbarlists a:hover{
+    text-decoration: underline;
+    color: black;
+}
+/*three dots*/
+
+.menu-bar{
+    display: none;
+}
+
+/*sidenavbarlists*/
+
+.side-navbar{
+     background-color: black;
+     width: 30%;
+     height: 100%;
+     position: fixed;
+     top: 0px;
+     left:-40%;
+     padding: 20px;
+     color: white;
+    transition: 1.5s;
+}
+.side-navbarlist {
+    margin: 10px;
+    margin-bottom: 30px;
+    
+}
+.side-navbarlist a{
+    text-decoration: none;
+    color: white;
+}
+.side-navbarlist a:hover{
+    text-decoration: underline;
+    
+}
+/*HEADER*/
+
+.header{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 50px;
+}
+.header-button{
+    background-color: black;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+}
+/*server*/
+.sevice-box{
+    padding: 20px;
+}
+.sevice-box1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.sevice-box2{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 10px;
+    align-items: center;
+    
+}
+.sevice-box2 div{
+    background-color: rgb(156, 218, 197);
+    padding: 10px;
+    border-radius: 5px;
+}
+.new-arrival{
+    display: inline;
+    
+    justify-content: space-around;
+}
+.new-arrival-con{
+    display: flex;
+    flex-wrap: wrap;
+   position: relative;
+   flex-basis: 20%;
+   justify-content: space-around;
+   margin-top: 20px;
+}
+.press-button{
+    background-color: black;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    border: none;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+/* media query */
+
+@media screen and (max-width:700px) {
+    .menu-bar{
+    display: block;
+}
+.navbarlists{
+    display: none;
+}
+.headimg{
+    display: none;
+}
+.sevice-box1{
+    display: none;
+}
+.sevice-box2{
+    flex-direction: column;
+}
+}
